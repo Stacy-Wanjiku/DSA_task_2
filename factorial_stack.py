@@ -1,7 +1,7 @@
 
 # DATA STRUCTURES AND ALGORITHMS - TASK TWO
 # Factorial Using Forward and Backward Stacks
-# Multimedia University of Kenya
+
 
 
 # MODULE 1: Forward Stack Implementation
